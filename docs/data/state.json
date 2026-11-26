@@ -1,37 +1,37 @@
 {
-  "last_updated": "2026-11-20T22:23:09.245419+08:00",
+  "last_updated": "2026-11-26T23:48:45.085166+08:00",
   "portfolio": {
-    "total_value": 221239.99977111816,
-    "total_stock_value": 21239.999771118164,
+    "total_value": 225500.0,
+    "total_stock_value": 25500.0,
     "cash_twd": 200000,
-    "cash_weight": 0.904,
+    "cash_weight": 0.8869,
     "positions": [
       {
         "ticker": "00631L.TW",
         "name": "台灣50正2（00631L）",
         "shares": 1000,
-        "price": 21.239999771118164,
-        "value": 21240.0,
-        "weight": 0.096,
+        "price": 25.5,
+        "value": 25500.0,
+        "weight": 0.1131,
         "beta": 2.0
       }
     ]
   },
   "rebalancing": {
     "target_alloc": 0.6,
-    "target_stock": 132744,
-    "current_stock": 21240,
-    "adjustment": 111504,
-    "shares_estimate": 5250,
+    "target_stock": 135300,
+    "current_stock": 25500,
+    "adjustment": 109800,
+    "shares_estimate": 4306,
     "action": "BUY",
     "status": "buy",
     "triggered": true,
-    "amount_twd": 111504,
-    "current_alloc": 0.096,
-    "dev_pct": -84.0,
+    "amount_twd": 109800,
+    "current_alloc": 0.1131,
+    "dev_pct": -81.15,
     "upper": 0.66,
     "lower": 0.54,
-    "current_beta": 0.192,
+    "current_beta": 0.2262,
     "target_beta": 1.2
   }
 }
